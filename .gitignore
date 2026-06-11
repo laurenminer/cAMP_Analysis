@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Run logs
+*.log
+
+# Per-dataset result dirs (bulk figures/metrics, regenerable)
+2025-*/
+
+# neuropal sub-analysis bulk data / outputs / env
+neuropal_analysis/*_extracted/
+neuropal_analysis/figures/
+neuropal_analysis/tables/
+neuropal_analysis/julia_env/
